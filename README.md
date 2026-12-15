@@ -1,3 +1,5 @@
+**Publisher:** Talha Riaz
+
 # flutter_smart_connectivity_plus
 
 Offline and flaky-network handling for Flutter.
