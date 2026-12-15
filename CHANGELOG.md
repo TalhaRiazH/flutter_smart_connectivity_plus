@@ -2,6 +2,10 @@
 
 All notable changes to this project are documented in this file.
 
+## 0.2.5
+
+* Clarify supported platforms: Android, iOS, web, macOS, and Windows.
+
 ## 0.2.4
 
 * Drop Linux from declared platforms.

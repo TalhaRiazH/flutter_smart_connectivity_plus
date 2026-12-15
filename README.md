@@ -4,6 +4,8 @@
 
 Offline and flaky-network handling for Flutter.
 
+**Supported platforms:** Android, iOS, web, macOS, Windows.
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/TalhaRiazH/flutter_smart_safe_area_images/main/screenshots/connectivity_demo.gif" alt="Offline banner, dialog, toast, and back online demo" width="320" />
 </p>
